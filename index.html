@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B Pavan Kumar | Portfolio</title>
+    <!-- Google Fonts: Outfit and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">BP<span>K.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-extra">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <div class="hero-background">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h2 class="reveal">Hello, I'm</h2>
+                    <h1 class="reveal">B Pavan Kumar</h1>
+                    <h3 class="role-container reveal">
+                        I am a <span id="typing-text"></span><span class="cursor">|</span>
+                    </h3>
+                    <p class="reveal">Based in Bengaluru, India. Specialized in AI/ML and modern web development.</p>
+                    <div class="hero-btns reveal">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        <a href="#" class="btn btn-outline" download>Download Resume <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">Get To Know More</span>
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <p>I am an <strong>Artificial Intelligence and Machine Learning student</strong> with a strong interest in building intelligent systems and modern web applications. Based in <strong>Bengaluru, India</strong>, I have extensive experience in Python, JavaScript, and machine learning tools.</p>
+                        <p>I enjoy solving real-world problems using AI, computer vision, and scalable web platforms. My goal is to create impactful technology that bridge the gap between human intuition and machine intelligence.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section grayscale-bg">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">Academic Journey</span>
+                    <h2>Education</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2021 – 2025</div>
+                        <div class="timeline-content">
+                            <h3>Ballari Institute of Technology and Management</h3>
+                            <p class="institution">Bachelor of Engineering – AI & ML</p>
+                            <span class="grade">CGPA: 7.14</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Pre-University</div>
+                        <div class="timeline-content">
+                            <h3>Narayana PU College</h3>
+                            <p class="institution">PCMB</p>
+                            <span class="grade">Score: 74%</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">SSLC</div>
+                        <div class="timeline-content">
+                            <h3>Bala Bodhini English Medium School</h3>
+                            <p class="institution">State Board</p>
+                            <span class="grade">Score: 68.9%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">Technical Expertise</span>
+                    <h2>What I Do</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-code"></i> Programming</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span>Python</span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                            <div class="skill-item"><span>C</span><div class="progress-bar"><div class="progress" style="width: 75%;"></div></div></div>
+                            <div class="skill-item"><span>Data Structures</span><div class="progress-bar"><div class="progress" style="width: 70%;"></div></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-brain"></i> Python Libraries</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span>NumPy</span><div class="progress-bar"><div class="progress" style="width: 85%;"></div></div></div>
+                            <div class="skill-item"><span>Pandas</span><div class="progress-bar"><div class="progress" style="width: 80%;"></div></div></div>
+                            <div class="skill-item"><span>Matplotlib</span><div class="progress-bar"><div class="progress" style="width: 75%;"></div></div></div>
+                            <div class="skill-item"><span>Scikit-learn</span><div class="progress-bar"><div class="progress" style="width: 80%;"></div></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span>HTML5 / CSS3</span><div class="progress-bar"><div class="progress" style="width: 95%;"></div></div></div>
+                            <div class="skill-item"><span>JavaScript (ES6+)</span><div class="progress-bar"><div class="progress" style="width: 85%;"></div></div></div>
+                            <div class="skill-item"><span>DOM / Async JS</span><div class="progress-bar"><div class="progress" style="width: 80%;"></div></div></div>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-tools"></i> Tools</h3>
+                        <div class="skill-items">
+                            <div class="skill-item"><span>Git/GitHub</span><div class="progress-bar"><div class="progress" style="width: 90%;"></div></div></div>
+                            <div class="skill-item"><span>MySQL Workbench</span><div class="progress-bar"><div class="progress" style="width: 75%;"></div></div></div>
+                            <div class="skill-item"><span>VS Code</span><div class="progress-bar"><div class="progress" style="width: 95%;"></div></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section grayscale-bg">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">My Works</span>
+                    <h2>Featured Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card reveal">
+                        <div class="project-info">
+                            <h3>Vaiu Platform</h3>
+                            <div class="project-tags">
+                                <span>JavaScript</span><span>ReactJS</span><span>NextJS</span><span>Git</span>
+                            </div>
+                            <p>Developed a scalable open-source platform integrating GitHub, Kanban boards, and real-time communication. Integrated AI features like chatbot-based code navigation.</p>
+                            <a href="#" class="project-link">View Details <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card reveal">
+                        <div class="project-info">
+                            <h3>Person Identification & Tracking</h3>
+                            <div class="project-tags">
+                                <span>Python</span><span>OpenCV</span><span>Flask</span><span>ReactJS</span>
+                            </div>
+                            <p>Real-time facial recognition system for automated attendance and campus security. Implemented multi-camera tracking to maintain identity consistency.</p>
+                            <a href="#" class="project-link">View Details <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Certifications -->
+        <section id="achievements" class="section">
+            <div class="container">
+                <div class="ach-cert-container">
+                    <div class="achievements reveal">
+                        <div class="section-title"><h2>Achievements</h2></div>
+                        <ul class="ach-list">
+                            <li><i class="fas fa-trophy"></i> 2nd Place - Inter-College Hackathon, BITM (2024)</li>
+                            <li><i class="fas fa-users"></i> Conducted Python Workshop for 30+ students</li>
+                        </ul>
+                    </div>
+                    <div class="certifications reveal">
+                        <div class="section-title"><h2>Certifications</h2></div>
+                        <ul class="cert-list">
+                            <li><i class="fas fa-certificate"></i> AI DevOps Engineer – Rooman Technologies</li>
+                            <li><i class="fas fa-certificate"></i> Python Basic – HackerRank</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section grayscale-bg">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">Get In Touch</span>
+                    <h2>Contact Me</h2>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal">
+                        <div class="contact-card">
+                            <i class="fas fa-envelope"></i>
+                            <h3>Email</h3>
+                            <p>bushingaripavankumar@gmail.com</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-phone"></i>
+                            <h3>Phone</h3>
+                            <p>+91 9535326851</p>
+                        </div>
+                        <div class="contact-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Location</h3>
+                            <p>Bengaluru, India</p>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://github.com/pavan953" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="mailto:bushingaripavankumar@gmail.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form reveal">
+                        <div class="input-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="input-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 B Pavan Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
